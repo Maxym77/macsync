@@ -1,0 +1,2 @@
+# macsync
+Personal MacSync application
